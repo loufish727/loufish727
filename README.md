@@ -24,7 +24,7 @@ Current engineering focus:
 - Row Level Security review
 - auth verification flow
 - modularizing a large legacy `app.js`
-- LFES-controlled refactoring with smoke tests, live verification, and documented rollback paths
+- smoke-tested refactoring with live verification and documented rollback checkpoints
 
 ## Supporting Work
 
@@ -33,7 +33,6 @@ Current engineering focus:
 
 ## Review Starting Points
 
-- [Current handoff](https://github.com/loufish727/MaintainOps/blob/main/docs/CURRENT_HANDOFF.md)
-- [Modularization plan](https://github.com/loufish727/MaintainOps/blob/main/docs/LFES/audits/APP_JS_MODULARIZATION_PLAN.md)
-- [QA log](https://github.com/loufish727/MaintainOps/blob/main/docs/QA_LOG.md)
-- [RLS live checkpoint](https://github.com/loufish727/MaintainOps/blob/main/docs/LFES/audits/RLS_LIVE_CHECKPOINT_2026-05-27.md)
+- [MaintainOps repository](https://github.com/loufish727/MaintainOps)
+- [Live MaintainOps app](https://loufish727.github.io/MaintainOps/)
+- [Current project handoff](https://github.com/loufish727/MaintainOps/blob/main/docs/CURRENT_HANDOFF.md)
