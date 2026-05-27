@@ -8,6 +8,7 @@ I am building MaintainOps, a maintenance operations web app for facilities teams
 
 - Live app: [loufish727.github.io/MaintainOps](https://loufish727.github.io/MaintainOps/)
 - Source: [github.com/loufish727/MaintainOps](https://github.com/loufish727/MaintainOps)
+- Review packet: [MaintainOps review packet](https://github.com/loufish727/MaintainOps/blob/main/docs/REVIEW_PACKET.md)
 
 MaintainOps is a Supabase-backed operations platform with:
 
@@ -21,18 +22,12 @@ MaintainOps is a Supabase-backed operations platform with:
 Current engineering focus:
 
 - production hardening
-- Row Level Security review
+- security and RLS review
 - auth verification flow
 - modularizing a large legacy `app.js`
-- smoke-tested refactoring with live verification and documented rollback checkpoints
+- practical smoke-tested refactoring
 
 ## Supporting Work
 
 - [loufish727.github.io](https://github.com/loufish727/loufish727.github.io) is the public front door for MaintainOps.
 - [SimpleCart](https://loufish727.github.io/simplecart/) is a smaller side project preserved under the Pages site.
-
-## Review Starting Points
-
-- [MaintainOps repository](https://github.com/loufish727/MaintainOps)
-- [Live MaintainOps app](https://loufish727.github.io/MaintainOps/)
-- [Current project handoff](https://github.com/loufish727/MaintainOps/blob/main/docs/CURRENT_HANDOFF.md)
